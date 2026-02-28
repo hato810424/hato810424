@@ -5,8 +5,9 @@ Webサイト / Webアプリや、Minecraft Pluginを開発してます。個人�
 [more suki...](https://github.com/stars/hato810424/lists/%E3%81%99%E3%81%8D)
 
 
-<img src="https://github-profile-summary-cards.hato810424.workers.dev/api/profile-details" width="100%" height="auto">
-
+<p align="center">
+  <img src="https://github-profile-summary-cards.hato810424.workers.dev/api/profile-details" width="97%" height="auto">
+</p>
 <p align="center">
   <img src="https://github-profile-summary-cards.hato810424.workers.dev/api/productive-time?utcOffset=9" width="48%" height="auto">
   <img src="https://github-profile-summary-cards.hato810424.workers.dev/api/most-commit-language" width="48%" height="auto">
